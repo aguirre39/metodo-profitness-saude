@@ -1,19 +1,20 @@
 # Alimentação Saudável 360
 
-> Site brasileiro de educação alimentar cotidiana, compreensão de rótulos de alimentos e informações ao consumidor sobre materiais digitais de receitas.
+> Portal brasileiro de educação alimentar cotidiana, compreensão de rótulos de alimentos, receitas caseiras gratuitas e informações transparentes ao consumidor.
 
-## Identidade do Portal e Vínculo Comercial
-- **Site editorial / Afiliado:** Alimentação Saudável 360 (`https://alimentacaosaudavel360.com.br/`), contato editorial `contato.marketingdigitalprap@gmail.com`.
-- **Relação comercial:** O site atua como afiliado comissionado na divulgação do produto digital *Emagrecer PRO*, comercializado pelo produtor independente **MY NEGOCIOS DIGITAIS LTDA** por meio da plataforma **Kiwify**.
-- **Aviso de saúde:** Todo o conteúdo publicado tem caráter educativo e não substitui diagnóstico, prescrição nutricional ou acompanhamento com médico ou nutricionista habilitado.
+## Identidade do Portal e Transparência
+- **Portal editorial:** Alimentação Saudável 360 (`https://alimentacaosaudavel360.com.br/`), contato editorial `contato.marketingdigitalprap@gmail.com`.
+- **Relação comercial:** O portal disponibiliza conteúdos educativos gratuitos e atua como afiliado comissionado em páginas identificadas com `rel="sponsored"` na divulgação do pacote digital *Emagrecer PRO*, comercializado por **MY NEGOCIOS DIGITAIS LTDA** via **Kiwify**.
+- **Aviso de saúde:** Todo o conteúdo publicado tem caráter educativo e culinário e não substitui diagnóstico, prescrição nutricional ou acompanhamento com médico ou nutricionista habilitado.
 
 ## Páginas Públicas Canônicas
-- [Página Inicial — Guias de Alimentação e Emagrecer PRO](https://alimentacaosaudavel360.com.br/): Apresenta os conteúdos gratuitos do portal, a separação entre textos educativos e espaço comercial de afiliação, e o resumo verificado no checkout público da Kiwify em 03/12/2026 (R$ 28,90 em pagamento único; suporte do produtor: `suporte.desafioemagrecerpro@gmail.com`).
-- [Emagrecimento Rápido: Riscos e Educação Alimentar](https://alimentacaosaudavel360.com.br/como-emagrecer-rapido/): Discute os riscos de dietas muito restritivas, apresenta a Classificação NOVA (Ministério da Saúde / NUPENS-USP), cuidados de higiene na cozinha, revisões Cochrane (CD015610 e CD008650) e um checklist educativo para avaliar informações de saúde na internet.
-- [Carboidratos e Dieta Low Carb: Guia e Rótulos](https://alimentacaosaudavel360.com.br/dieta-low-carb/): Explica o papel dos carboidratos na alimentação brasileira, a revisão Cochrane de Naude et al. (2022, CD013334), diretrizes da OMS (2023) e normas da Anvisa (RDC 727/2022, RDC 429/2020 e IN 75/2020), incluindo guia visual interativo de leitura de embalagem fictícia.
-- [10 Receitas de Sucos com Frutas e Vegetais](https://alimentacaosaudavel360.com.br/receitas-de-sucos/): Apresenta dez receitas culinárias caseiras de sucos com frutas e vegetais no próprio HTML, orientações de higienização em cinco passos (Ministério da Saúde / Anvisa), conservação doméstica e download gratuito do livro digital ilustrado em PDF (13 páginas, 898 KB, sem cadastro e sem alegações de desintoxicação).
-- [Emagrecer PRO Funciona? Guia ao Consumidor](https://alimentacaosaudavel360.com.br/emagrecer-pro-funciona/): Diferencia dados conferidos no checkout público da Kiwify de declarações promocionais do produtor e conteúdo interno não inspecionado, além de explicar o prazo legal do artigo 49 do Código de Defesa do Consumidor.
+- [Página Inicial — Educação Alimentar, Rótulos e Receitas](https://alimentacaosaudavel360.com.br/): Porta de entrada para os guias gratuitos, ferramentas interativas, receitas em PDF sem cadastro e resumo transparente de oferta de afiliado.
+- [Emagrecimento Rápido: Riscos e Educação Alimentar](https://alimentacaosaudavel360.com.br/como-emagrecer-rapido/): Discute os riscos de dietas muito restritivas, apresenta a Classificação NOVA (Ministério da Saúde / NUPENS-USP), planejamento doméstico, higiene na cozinha, revisões Cochrane (CD015610 e CD008650) e checklist educativo de seis critérios.
+- [Carboidratos e Dieta Low Carb: Guia e Rótulos](https://alimentacaosaudavel360.com.br/dieta-low-carb/): Explica o papel dos carboidratos na alimentação brasileira, a revisão Cochrane de Naude et al. (2022, CD013334), diretrizes da OMS (2023) e normas da Anvisa (RDC 727/2022, RDC 429/2020 e IN 75/2020), incluindo guia visual interativo de embalagem fictícia.
+- [10 Receitas de Sucos com Frutas e Vegetais](https://alimentacaosaudavel360.com.br/receitas-de-sucos/): Apresenta dez receitas culinárias caseiras completas no próprio HTML, orientações de higienização em cinco passos (Ministério da Saúde / Anvisa), conservação doméstica e download gratuito do livro digital ilustrado em PDF (13 páginas, 898 KB, sem cadastro e sem alegações de desintoxicação).
+- [Emagrecer PRO Funciona? Guia ao Consumidor](https://alimentacaosaudavel360.com.br/emagrecer-pro-funciona/): Separa dados conferidos no checkout público da Kiwify (03/12/2026) de declarações promocionais do produtor e conteúdo interno não inspecionado, além de explicar o prazo legal do artigo 49 do Código de Defesa do Consumidor.
+- [Política Editorial e Transparência](https://alimentacaosaudavel360.com.br/transparencia/): Centraliza a metodologia editorial, critérios de seleção de fontes científicas, política de correções, funcionamento da afiliação, conflitos de interesses, divisão de responsabilidades, direitos do consumidor, privacidade (LGPD) e canal de contato.
 
 ## Recursos Técnicos e Materiais Gratuitos
-- [PDF Gratuito — 10 Receitas de Sucos com Frutas e Vegetais](https://alimentacaosaudavel360.com.br/materiais-gratuitos/10-receitas-de-sucos-frutas-vegetais-as360.pdf) (application/pdf, 13 páginas, 898 KB, acesso livre sem cadastro)
+- [PDF Gratuito — 10 Receitas de Sucos com Frutas e Vegetais](https://alimentacaosaudavel360.com.br/materiais-gratuitos/10-receitas-de-sucos-frutas-vegetais-as360.pdf) (`application/pdf`, 13 páginas, 898 KB, acesso livre sem cadastro)
 - [Sitemap XML](https://alimentacaosaudavel360.com.br/sitemap.xml)
