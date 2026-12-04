@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-label="Diagrama educativo dos quatro grupos da Classificação NOVA do Guia Alimentar para a População Brasileira">
+  <rect width="840" height="430" rx="16" fill="#FFFFFF" stroke="#D1D9D5" stroke-width="2"/>
+  <rect x="0" y="0" width="840" height="64" rx="16" fill="#0F5132"/>
+  <rect x="0" y="48" width="840" height="16" fill="#0F5132"/>
+  <text x="420" y="39" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Guia Alimentar para a População Brasileira — Classificação NOVA</text>
+
+  <g transform="translate(24,86)">
+    <rect width="186" height="278" rx="10" fill="#ECFDF5" stroke="#0F5132" stroke-width="2"/>
+    <rect width="186" height="36" rx="10" fill="#0F5132"/>
+    <text x="93" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">1. BASE DA ROTINA</text>
+    <text x="93" y="66" text-anchor="middle" fill="#0A3A24" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">In natura ou</text>
+    <text x="93" y="86" text-anchor="middle" fill="#0A3A24" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">minimamente</text>
+    <text x="93" y="106" text-anchor="middle" fill="#0A3A24" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">processados</text>
+    <text x="93" y="142" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Arroz, feijão, lentilha</text>
+    <text x="93" y="166" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Frutas, legumes, folhas</text>
+    <text x="93" y="190" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Ovos, peixes, carnes</text>
+    <text x="93" y="214" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Mandioca, milho, aveia</text>
+    <text x="93" y="254" text-anchor="middle" fill="#0A3A24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Prioridade cotidiana</text>
+  </g>
+
+  <g transform="translate(226,86)">
+    <rect width="186" height="278" rx="10" fill="#F3F6F4" stroke="#166534" stroke-width="2"/>
+    <rect width="186" height="36" rx="10" fill="#166534"/>
+    <text x="93" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">2. PEQUENAS PORÇÕES</text>
+    <text x="93" y="66" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">Ingredientes</text>
+    <text x="93" y="86" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">culinários</text>
+    <text x="93" y="106" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">processados</text>
+    <text x="93" y="142" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Óleos vegetais e azeite</text>
+    <text x="93" y="166" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Manteiga</text>
+    <text x="93" y="190" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Sal de cozinha</text>
+    <text x="93" y="214" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Açúcar culinário</text>
+    <text x="93" y="254" text-anchor="middle" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Usar com moderação</text>
+  </g>
+
+  <g transform="translate(428,86)">
+    <rect width="186" height="278" rx="10" fill="#FFFBEB" stroke="#B45309" stroke-width="2"/>
+    <rect width="186" height="36" rx="10" fill="#B45309"/>
+    <text x="93" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">3. CONSUMO LIMITADO</text>
+    <text x="93" y="72" text-anchor="middle" fill="#78350F" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">Alimentos</text>
+    <text x="93" y="92" text-anchor="middle" fill="#78350F" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">processados</text>
+    <text x="93" y="142" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Conservas em salmoura</text>
+    <text x="93" y="166" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Queijos tradicionais</text>
+    <text x="93" y="190" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Pães artesanais simples</text>
+    <text x="93" y="214" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Extrato de tomate puro</text>
+    <text x="93" y="254" text-anchor="middle" fill="#78350F" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Como acompanhamento</text>
+  </g>
+
+  <g transform="translate(630,86)">
+    <rect width="186" height="278" rx="10" fill="#FEF2F2" stroke="#991B1B" stroke-width="2"/>
+    <rect width="186" height="36" rx="10" fill="#991B1B"/>
+    <text x="93" y="23" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">4. EVITAR NA ROTINA</text>
+    <text x="93" y="72" text-anchor="middle" fill="#7F1D1D" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">Alimentos</text>
+    <text x="93" y="92" text-anchor="middle" fill="#7F1D1D" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">ultraprocessados</text>
+    <text x="93" y="142" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Refrigerantes e refrescos</text>
+    <text x="93" y="166" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Biscoitos recheados</text>
+    <text x="93" y="190" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Embutidos industriais</text>
+    <text x="93" y="214" text-anchor="middle" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Pratos prontos congelados</text>
+    <text x="93" y="254" text-anchor="middle" fill="#7F1D1D" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Formulações industriais</text>
+  </g>
+
+  <text x="420" y="402" text-anchor="middle" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="12">Fonte: Ministério da Saúde — Guia Alimentar para a População Brasileira (2ª ed.) e NUPENS/USP. Material educativo.</text>
+</svg>

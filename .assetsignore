@@ -1,0 +1,14 @@
+# Cloudflare Workers Static Assets — Arquivos excluidos do deploy publico
+_reports
+_reports/**
+_backup
+_backup/**
+pdf
+pdf/**
+.htaccess
+.gitignore
+.git
+wrangler.jsonc
+*.bak
+.DS_Store
+Thumbs.db

@@ -1,14 +1,24 @@
-# =========================================================
-# Estratégia Híbrida GEO/AEO 2026: Citação SIM | Treino NÃO
-# =========================================================
+# =============================================================================
+# robots.txt — alimentacaosaudavel360.com.br
+# Politica editorial: permitir mecanismos de busca e agentes de pesquisa/citacao
+# sob demanda; manifestar restricao para crawlers de treinamento de modelos.
+# Nota tecnica:
+# - robots.txt nao substitui controle de acesso para arquivos privados.
+# - Permitir um agente nao garante indexacao ou citacao em respostas de IA.
+# - O cumprimento depende da aderencia de cada operador de crawler.
+# =============================================================================
 
-# 1. PERMITIR MOTORES DE BUSCA E CITAÇÃO DE IA (Geram Tráfego e Vendas)
+# 1. Mecanismos de busca tradicionais
 User-agent: Googlebot
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
+User-agent: Applebot
+Allow: /
+
+# 2. Agentes de busca e recuperacao acionada por usuarios (documentados)
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -27,17 +37,14 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
-User-agent: Applebot
-Allow: /
-
-# Meta AI (Permite busca no WhatsApp, Instagram e prévias de link)
+# 3. Previas sociais e indexacao de busca Meta
 User-agent: meta-webindexer
 Allow: /
 
 User-agent: facebookexternalhit
 Allow: /
 
-# 2. BLOQUEAR APENAS TREINAMENTO MACRO (Sem geração de cliques)
+# 4. Crawlers declarados de coleta para treinamento de modelos
 User-agent: GPTBot
 Disallow: /
 
@@ -65,9 +72,9 @@ Disallow: /
 User-agent: anthropic-ai
 Disallow: /
 
-# 3. REGRA GERAL
+# 5. Regra geral para demais agentes
 User-agent: *
 Allow: /
 
-# 4. SITEMAP OFICIAL
+# 6. Sitemap oficial (URLs canonicas com barra final e HTTP 200)
 Sitemap: https://alimentacaosaudavel360.com.br/sitemap.xml

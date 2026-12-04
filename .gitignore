@@ -1,0 +1,15 @@
+# Relatorios privados de auditoria e backups locais (nunca publicar)
+_reports/
+_backup/
+*.bak
+
+# Cloudflare Wrangler / ambiente local
+.wrangler/
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

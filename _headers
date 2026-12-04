@@ -1,0 +1,30 @@
+# =============================================================================
+# Cloudflare Workers Static Assets / Cloudflare Pages — Security & Cache Headers
+# Aplicado na borda para alimentacaosaudavel360.com.br
+# Nota: HSTS sem includeSubDomains e sem preload ate validacao completa do DNS.
+# =============================================================================
+
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.clarity.ms; style-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://*.clarity.ms https://c.bing.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://region1.google-analytics.com https://*.clarity.ms; frame-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/imagem/*
+  Cache-Control: public, max-age=2592000
+
+/pdf/*
+  X-Robots-Tag: noindex, nofollow
+
+/_reports/*
+  X-Robots-Tag: noindex, nofollow
+
+/materiais-gratuitos/10-receitas-de-sucos-frutas-vegetais-as360.pdf
+  Content-Type: application/pdf
+  Cache-Control: public, max-age=604800
+  Link: <https://alimentacaosaudavel360.com.br/receitas-de-sucos/>; rel="canonical"

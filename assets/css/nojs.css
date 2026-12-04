@@ -1,0 +1,8 @@
+/* Fallback sem JavaScript: exibe a navegacao mobile normalmente */
+.nav-toggle {
+  display: none !important;
+}
+
+.site-nav {
+  display: block !important;
+}
